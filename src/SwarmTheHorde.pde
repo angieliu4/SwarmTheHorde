@@ -85,7 +85,7 @@ void setup() {
   //setup timers
   pTime = new Timer(0); //will get set when player chooses character (in mouse clicked)
   enemyTime = new Timer(3000);
-  waveTime = new Timer(30000);
+  waveTime = new Timer(60000);
 
   //image setup
   fat = loadImage("fatrat.png");
