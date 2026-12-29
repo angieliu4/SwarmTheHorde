@@ -2,7 +2,14 @@
 ![Title](https://github.com/angieliu4/SwarmTheHorde/blob/main/images/gametitle.png?raw=true)
 #### Humanity's last chance is... guinea pigs!?
 
-Swarm the Horde is a bullet heaven, rouge-like game. Players will kill spawning enemies, level up, and evolve their character. Players must survive for at least 15 minutes to win. If they lose too much health, they die and have to start over. There will be two characters to choose from.
+The Horde has invaded. With humanity on the brink of collapse, it is up Hank and Apricot to save the world. However, how are two guinea pigs going to stop an extinction level threat?
+
+It seems there's more to Hank and Apricot than meets the eye...
+
+Level up your character, upgrade your stats, and unlock new evolutions to beat the Horde once and for all in this bullet-heaven game!
+
+
+
 
 ##### *Dependencies:*
 Need to install Processing! [Processing Page](https://processing.org/)
