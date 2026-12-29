@@ -14,27 +14,27 @@ class Enemy {
       w = 50;
       h = 40;
       damage = 1;
-      health = 75;
+      health = 40;
     } else if (type == "blue") {
       w = 35;
       h = 35;
       damage = 0.3;
-      health = 25;
+      health = 10;
     } else if (type == "green") {
       w = 25;
       h = 65;
       damage = 2;
-      health = 150;
+      health = 75;
     } else if (type == "black") {
       w = 25;
       h = 45;
       damage = 3;
-      health = 300;
+      health = 150;
     } else if (type == "pink") {
       w = 25;
       h = 35;
       damage = 4;
-      health = 450;
+      health = 250;
     }
   }
 

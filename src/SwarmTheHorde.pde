@@ -6,7 +6,7 @@ import processing.sound.*;
 PFont PixelFont;
 
 //images
-PImage fat, moldy, demon, chicken, ball, flabbergasted, logarithmic, seasoned, angel, blurry, croissant, sleepy, fat1, moldy1, demon1, chicken1, ball1, flabbergasted1, logarithmic1, seasoned1, angel1, blurry1, croissant1, sleepy1;
+PImage fat, moldy, demon, chicken, ball, flabbergasted, logarithmic, seasoned, angel, blurry, croissant, sleepy, angelhank, fat1, moldy1, demon1, chicken1, ball1, flabbergasted1, logarithmic1, seasoned1, angel1, blurry1, croissant1, sleepy1;
 PImage gamebar, levelup, titleborder, gametitle;
 
 //sounds
@@ -85,7 +85,7 @@ void setup() {
   //setup timers
   pTime = new Timer(0); //will get set when player chooses character (in mouse clicked)
   enemyTime = new Timer(3000);
-  waveTime = new Timer(60000);
+  waveTime = new Timer(30000);
 
   //image setup
   fat = loadImage("fatrat.png");
@@ -100,6 +100,7 @@ void setup() {
   croissant = loadImage("croissantrat.png");
   angel = loadImage("angelrat.png");
   sleepy = loadImage("sleepyrat.png");
+  angelhank = loadImage("angelhank.png");
 
   //images just for the title screen, i have no better solution T_T
   fat1 = loadImage("fatrat.png");
@@ -401,7 +402,7 @@ void gameScreen() {
       if (player.exp >= player.maxExp) {
         player.exp -= player.maxExp;
         level += 1;
-        player.maxExp += 150;
+        player.maxExp += 50;
         if (level == 15 || level == 25 || level == 35 || level == 45 || level == 55) {
           screen = "evolution";
         } else {
@@ -420,7 +421,9 @@ void gameScreen() {
   //wave timer
   if (waveTime.isFinished()) {
     wave += 1;
-    enemyTime.totalTime -= 200;
+    if (wave <= 11) {
+      enemyTime.totalTime -= 280;
+    }
     waveTime.start();
   }
 
@@ -617,9 +620,11 @@ void creditsScreen() {
   textSize(70);
   text("Made by Angie Liu!", 600, 400);
   textSize(40);
-  text("In loving memory of Apricot.\n 2021 - 2026. \n May you rest in peace and fly high.", 600, 600);
+  text("In loving memory of Apricot and Hank.\n 2021 - 2026. \n May you rest in peace and fly high.", 600, 600);
   angel.resize(200, 200);
-  image(angel, 600, 750);
+  angelhank.resize(200, 200);
+  image(angel, 450, 750);
+  image(angelhank, 750, 750);
 
   //rendering buttons
   btnBack.display();
