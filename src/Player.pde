@@ -3,8 +3,8 @@
 class Player {
   float x, y, w, h, speed;
   float health = 100; //will get changed when player chooses character (in mouse clicked)
-  float exp = 0;
-  float maxExp = 100;
+  int exp = 0;
+  int maxExp = 100;
   float maxHealth = 100; //will get changed when player chooses character (in mouse clicked)
 
   String character;

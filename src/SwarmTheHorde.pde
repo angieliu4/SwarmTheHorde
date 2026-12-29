@@ -85,7 +85,7 @@ void setup() {
   //setup timers
   pTime = new Timer(0); //will get set when player chooses character (in mouse clicked)
   enemyTime = new Timer(3000);
-  waveTime = new Timer(60000);
+  waveTime = new Timer(30000);
 
   //image setup
   fat = loadImage("fatrat.png");
@@ -422,7 +422,7 @@ void gameScreen() {
   if (waveTime.isFinished()) {
     wave += 1;
     if (wave <= 11) {
-      enemyTime.totalTime -= 280;
+      enemyTime.totalTime -= 235;
     }
     waveTime.start();
   }
@@ -542,6 +542,8 @@ void evolution() {
       text("+10 Damage", 600, 625);
       text("-0.35 Fire Rate", 600, 665);
       text("+15 Health", 600, 700);
+      text("Projectiles Hit Twice!", 600, 600);
+      isPiercing = true;
       currentEvo = "Sleepy Rat";
     } else if (level == 35) {
       text("Blurry Rat", 600, 350);
@@ -550,8 +552,6 @@ void evolution() {
       text("+10 Damage", 600, 625);
       text("-0.35 Fire Rate", 600, 665);
       text("+15 Health", 600, 700);
-      text("Projectiles Hit Twice!", 600, 600);
-      isPiercing = true;
       currentEvo = "Blurry Rat";
     } else if (level == 45) {
       text("Croissant Rat", 600, 350);
@@ -563,12 +563,12 @@ void evolution() {
       currentEvo = "Croissant Rat";
     } else if (level == 55) {
       text("Angel Rat", 600, 350);
-      image(angel, 600, 490);
       angel.resize(140, 140);
+      image(angel, 600, 490);
       text("+20 Damage", 600, 625);
       text("-0.45 Fire Rate", 600, 665);
       text("+20 Health", 600, 700);
-      currentEvo = "Rotisserie Rat";
+      currentEvo = "Angel Rat";
     }
   }
   //rendering buttons
@@ -712,7 +712,7 @@ void reset () {
     player.maxHealth = 90;
     playerDamage = 13;
     player.speed = 5.5;
-    pTime.totalTime = 2700;
+    pTime.totalTime = 2300;
     currentEvo = "Moldy Rat";
   }
   player.x = 600;
@@ -731,6 +731,7 @@ void reset () {
   enemies.clear();
   exps.clear();
   pTime.start();
+  enemyTime.totalTime = 3000;
   enemyTime.start();
   waveTime.start();
 }
