@@ -8,15 +8,11 @@ It seems there's more to Hank and Apricot than meets the eye...
 
 Level up your character, upgrade your stats, and unlock new evolutions to beat the Horde once and for all in this bullet-heaven game!
 
+##### *Installation*:
+Users can install and play using two different ways:
 
-
-
-##### *Dependencies:*
-Need to install Processing! [Processing Page](https://processing.org/)
-Once installed, download entire respository. Go to the "src" folder, click on any file ending in .pde. If it says "move file or keep in folder?" click "keep". Once the files are open, click the run button in the upper left hand corner.
-
-##### *Phase Three Progress:*
-Added functioning UI, restart function (still a little buggy), ability to quit game
+1.Ensure you have Java OpenJDK 17 or a later version installed. If not, you can download it [here](https://adoptium.net/temurin/releases/?variant=openjdk17&version=17&os=any&arch=any). In the “DOWNLOADS” section of the project, choose your platform and download the application file. Extract the file contents. Open the folder. Open the application titled “src.”
+2.Install Processing [here](https://processing.org/download). Open the link under the “SWARM THE HORDE REPOSITORY" section of the project. Click on the button labeled “Code” (green button near the top of the repository). Click on “Download ZIP.” Extract file contents. Open the folder and click on the folder titled “src.” Open the file titled “SwarmTheHorde.” If Processing prompts you to move the file to a different folder, DO NOT move the file. Instead, select “Keep.” Press the “Play” button in the upper left-hand corner.
 
 ##### *Purpose*:
 To entertain.
@@ -35,3 +31,16 @@ At least 6 different forms for each character, at least five enemy types, fully 
 
 ##### *UML:*
 ![UML](https://github.com/angieliu4/SwarmTheHorde/blob/main/images/STHUML.png?raw=true)
+
+##### *Main Menu*:
+![MockUp](=https://github.com/angieliu4/SwarmTheHorde/blob/main/images/game%20showcase/STHTitleScreen.png?raw=true)
+
+##### *Character Select*:
+![MockUp](https://github.com/angieliu4/SwarmTheHorde/blob/main/images/game%20showcase/STHCharacterSelect.png?raw=true)
+
+##### *Running Game*:
+![MockUp](https://github.com/angieliu4/SwarmTheHorde/blob/main/images/game%20showcase/STHGameplay1.png?raw=true)
+![MockUp](https://github.com/angieliu4/SwarmTheHorde/blob/main/images/game%20showcase/STHGameplay2.png?raw=true)
+![MockUp](https://github.com/angieliu4/SwarmTheHorde/blob/main/images/game%20showcase/STHGameplay3.png?raw=true)
+![MockUp](https://github.com/angieliu4/SwarmTheHorde/blob/main/images/game%20showcase/STHGameplay4.png?raw=true)
+![MockUp](https://github.com/angieliu4/SwarmTheHorde/blob/main/images/game%20showcase/STHGameplay5.png?raw=true)
