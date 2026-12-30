@@ -40,7 +40,11 @@ At least 6 different forms for each character, at least five enemy types, fully 
 
 ##### *Running Game*:
 ![Gameplay1](https://github.com/angieliu4/SwarmTheHorde/blob/main/images/game%20showcase/STHGameplay1.png?raw=true)
+
 ![Gameplay2](https://github.com/angieliu4/SwarmTheHorde/blob/main/images/game%20showcase/STHGameplay2.png?raw=true)
+
 ![Gameplay3](https://github.com/angieliu4/SwarmTheHorde/blob/main/images/game%20showcase/STHGameplay3.png?raw=true)
+
 ![Gameplay4](https://github.com/angieliu4/SwarmTheHorde/blob/main/images/game%20showcase/STHGameplay4.png?raw=true)
+
 ![Gameplay5](https://github.com/angieliu4/SwarmTheHorde/blob/main/images/game%20showcase/STHGameplay5.png?raw=true)
