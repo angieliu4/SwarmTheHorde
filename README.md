@@ -12,6 +12,7 @@ Level up your character, upgrade your stats, and unlock new evolutions to beat t
 Users can install and play using two different ways:
 
 1.Ensure you have Java OpenJDK 17 or a later version installed. If not, you can download it [here](https://adoptium.net/temurin/releases/?variant=openjdk17&version=17&os=any&arch=any). In the “DOWNLOADS” section of the project, choose your platform and download the application file. Extract the file contents. Open the folder. Open the application titled “src.”
+
 2.Install Processing [here](https://processing.org/download). Open the link under the “SWARM THE HORDE REPOSITORY" section of the project. Click on the button labeled “Code” (green button near the top of the repository). Click on “Download ZIP.” Extract file contents. Open the folder and click on the folder titled “src.” Open the file titled “SwarmTheHorde.” If Processing prompts you to move the file to a different folder, DO NOT move the file. Instead, select “Keep.” Press the “Play” button in the upper left-hand corner.
 
 ##### *Purpose*:
